@@ -1,0 +1,102 @@
+/* ================= GLOBAL ================= */
+body {
+  background: linear-gradient(135deg, #eef2f7, #f8fafc);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* ================= CONTAINER FIX ================= */
+.page-container {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+/* ================= CARDS ================= */
+.card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* ================= DASHBOARD STATS ================= */
+.stat-card {
+  padding: 25px;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h4 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.stat-total { background: #1f2937; }
+.stat-applied { background: #3b82f6; }
+.stat-interviewed { background: #6366f1; }
+.stat-offered { background: #10b981; }
+.stat-rejected { background: #ef4444; }
+
+/* ================= TABLE ================= */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: #1f2937;
+  color: white;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+/* ================= FORMS ================= */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ================= AUTH PAGES ================= */
+.auth-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 400px;
+  padding: 40px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}

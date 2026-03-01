@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (important if storing resumes locally)
+uploads/
+
+# VS Code
+.vscode/
+
+# Coverage reports
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Database files (if using SQLite in future)
+*.sqlite
+*.db
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Optional: dotenv example
+.env.local
